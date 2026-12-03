@@ -2,7 +2,7 @@
 
 | **Name:** | kishore M | **Reg. No.:** | 26018369 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |3/12/2026 | **Batch / Section:** | 19EE305-260DJ121|
 
 ---
 
