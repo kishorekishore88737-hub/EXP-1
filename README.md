@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:*kishore M* |  | **Reg. No.:** |  |
+| **Name:** | kishore M | **Reg. No.:** | 26018369 |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
