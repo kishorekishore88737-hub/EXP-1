@@ -54,9 +54,10 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-![WhatsApp Image 2025-10-21 at 14 15 27_15e77a2c](https://github.com/user-attachments/assets/8cc9c826-7ec1-4a9a-a896-f68d22568c31)
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/132f050e-721e-4ac3-aad7-642226d00f39" />
+
 ### B. KCL circuit diagram
-![WhatsApp Image 2025-10-21 at 14 15 28_cb132f1a](https://github.com/user-attachments/assets/56f732da-feaf-43cd-84c7-c20a7226e81f)
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/f9f5e305-38b6-4888-96b2-b100fbe0bdb6" />
 
 ## SIMULATION USING PROTEUS
 
@@ -102,9 +103,8 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 
 a.   KVL:
  
-![WhatsApp Image 2025-10-21 at 14 16 50_8ba1a909](https://github.com/user-attachments/assets/e1e41038-9ada-4f73-a756-afd2d0a9c913)
-![WhatsApp Image 2025-10-21 at 14 16 50_c7d0fc78](https://github.com/user-attachments/assets/2ec2c4c7-b128-4510-8efe-fc948a91cb5a)
-
+<img width="1600" height="912" alt="image" src="https://github.com/user-attachments/assets/84a7a87c-45ae-43cc-a67e-1f3e29bb3797" />
+<img width="1600" height="867" alt="image" src="https://github.com/user-attachments/assets/5d44c359-b9ab-408a-97c7-b3a4336f8f7f" />
 
 
 ### B. KCL
@@ -113,8 +113,8 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-![WhatsApp Image 2025-10-21 at 14 17 44_169cd04c](https://github.com/user-attachments/assets/48c15f9e-94c6-4c87-993f-58f6e316c317)
-![WhatsApp Image 2025-10-21 at 14 17 44_3fa1d2cb](https://github.com/user-attachments/assets/7fdd1b02-7270-4ff9-bde5-6b7b80a28efe)
+<img width="1599" height="1350" alt="image" src="https://github.com/user-attachments/assets/24363763-405a-4a8d-b8db-4f4d9edc0366" />
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/c55119ac-f620-425c-b22c-2769a26776d9" />
 
 
 
